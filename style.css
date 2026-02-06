@@ -1,0 +1,54 @@
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #ffb6c1; 
+  color: white;
+  overflow: hidden;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.buttons {
+  position: relative;
+  width: 300px;
+  height: 150px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #4CAF50;
+  color: white;
+}
+
+#no {
+  background: #f44336;
+  color: white;
+  position: absolute;
+  left: 120px;
+  top: 60px;
+}
+
+#result {
+  margin-top: 30px;
+  display: none;
+}
+
+#result img,
+#result video {
+  max-width: 300px;
+  border-radius: 15px;
+}
